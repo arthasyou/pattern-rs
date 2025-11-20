@@ -1,0 +1,8 @@
+/target
+.cargo
+.serena
+.claude
+
+#MacOS
+**/.DS_Store
+
