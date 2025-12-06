@@ -1,6 +1,11 @@
-[package]
-name = "pattern-rs"
-version = "0.1.0"
-edition = "2024"
+[workspace]
+members = [
+    "crates/pattern-core",
+    "crates/cli",
+]
+resolver = "3"
 
-[dependencies]
+[workspace.package]
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/arthasyou/mcp-rs"

@@ -3,5 +3,12 @@
 version = 4
 
 [[package]]
-name = "pattern-rs"
+name = "pattern-cli"
+version = "0.1.0"
+dependencies = [
+ "pattern-core",
+]
+
+[[package]]
+name = "pattern-core"
 version = "0.1.0"
